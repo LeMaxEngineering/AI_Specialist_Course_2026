@@ -1,0 +1,17 @@
+.venv/
+capstone/api/.venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+.pytest_cache/
+node_modules/
+out/
